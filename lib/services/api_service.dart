@@ -167,6 +167,7 @@ class ApiService {
     required int productId,
     required double newReading,
     String? date,
+  
   }) async {
     print("[ApiService] Creating meter reading for meter ID: $meterId");
 
