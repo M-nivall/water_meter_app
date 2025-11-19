@@ -145,7 +145,6 @@ class ApiService {
           'note': note,
         }),
       );
-
       final data = _safeJsonDecode(response.body);
       if (response.statusCode == 200 && data['success'] == true) {
         return {'success': true, ...data};
