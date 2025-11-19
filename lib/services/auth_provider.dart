@@ -44,6 +44,7 @@ class AuthProvider with ChangeNotifier {
     _isLoading = true;
     notifyListeners();
     try {
+      
       final response = await _apiService.logout();
 
       if (response['success'] == true) {

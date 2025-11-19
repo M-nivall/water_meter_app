@@ -152,7 +152,6 @@ class ApiService {
         _token = null;
         return {'success': false, 'message': 'Authentication required'};
       }
-
       return {
         'success': false,
         'message': data['error'] ?? 'Failed to create water meter',
